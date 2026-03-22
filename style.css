@@ -897,6 +897,11 @@ section {
   color: var(--accent-green); font-weight: 600;
   display: none;
 }
+.form-error {
+  text-align: center; padding: 20px;
+  color: #ff4d4d; font-weight: 600;
+  display: none;
+}
 
 /* ===== FOOTER ===== */
 footer {
