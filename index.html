@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pankaj Kumar Yadav | Cybersecurity Enthusiast & Python Developer</title>
+  <meta name="description"
+    content="Personal portfolio of Pankaj Kumar Yadav — Computer Science student, Cybersecurity Enthusiast, Python Developer, and Bug Bounty Learner at Lovely Professional University." />
+  <meta name="keywords"
+    content="Pankaj Kumar Yadav, Cybersecurity, Python Developer, Bug Bounty, Ethical Hacking, Portfolio, LPU" />
+  <meta property="og:title" content="Pankaj Kumar Yadav | Cybersecurity Portfolio" />
+  <meta property="og:description"
+    content="CS student | Cybersecurity Enthusiast | Python Developer | Bug Bounty Learner" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Animated Particle Background -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">&lt;<span>PKY</span>/&gt;</div>
+    <div class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#certificates">Certs</a>
+      <a href="#achievements">Awards</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- ===== HOME ===== -->
+  <section id="home">
+    <div class="hero-container">
+      <div class="hero-left">
+        <h1 class="hero-name">Pankaj Kumar Yadav</h1>
+        <div class="hero-title">
+          &gt;&nbsp;<span id="typing-text"></span><span class="type-cursor"></span>
+        </div>
+        <p class="hero-intro">
+          Passionate about <strong style="color:var(--accent-cyan)">cybersecurity</strong>, ethical hacking, and
+          building security tools. On a mission to secure the digital world — one vulnerability at a time.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary"><i class="fas fa-code"></i> View My Works</a>
+          <a href="#contact" class="btn btn-outline"><i class="fas fa-envelope"></i> Contact Me</a>
+          <a href="assets/Resume.pdf" target="_blank" rel="noopener" class="btn btn-ghost"><i
+              class="fas fa-download"></i> Download Resume</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="hero-photo-wrap">
+          <img src="assets/profile.png" alt="Pankaj Kumar Yadav" class="hero-photo" id="profilePhoto" />
+          <div class="hero-status">Open to Opportunities</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about">
+    <div class="section-header reveal">
+      <h2 class="section-title">About Me</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-img-wrap reveal-left">
+        <img src="assets/profile.png" alt="Pankaj Kumar Yadav" />
+        <div class="about-img-overlay"></div>
+        <div class="about-tag-row">
+          <span class="tag tag-cyan">🔐 Cybersecurity</span>
+          <span class="tag tag-green">🐍 Python Dev</span>
+          <span class="tag tag-purple">🎯 Bug Bounty</span>
+          <span class="tag tag-cyan">🔍 OSINT</span>
+          <span class="tag tag-green">💻 CS Student</span>
+        </div>
+      </div>
+      <div class="about-content reveal-right">
+        <p>
+          I'm <strong style="color:var(--accent-cyan)">Pankaj Kumar Yadav</strong>, a Computer Science and Engineering
+          student at <strong style="color:var(--accent-green)">Lovely Professional University</strong>, Punjab. I'm
+          deeply passionate about cybersecurity, ethical hacking, and the ever-evolving landscape of digital security.
+        </p>
+        <p>
+          My journey in tech revolves around understanding how systems work — and how they can be broken. From
+          developing Python-based CLI tools for penetration testing to designing real-time firewall systems, I bring a
+          builder's mindset to every security challenge.
+        </p>
+        <p>
+          I'm actively exploring <strong style="color:var(--accent-cyan)">penetration testing</strong>, <strong
+            style="color:var(--accent-green)">OSINT techniques</strong>, <strong style="color:var(--accent-cyan)">bug
+            bounty hunting</strong>, and <strong style="color:var(--accent-green)">network security</strong>. I believe
+          the best defenders are those who think like attackers.
+        </p>
+        <div class="about-highlights">
+          <div class="highlight-card">
+            <div class="highlight-icon">🎓</div>
+            <div class="highlight-label">University</div>
+            <div class="highlight-value">Lovely Professional University</div>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-icon">🔐</div>
+            <div class="highlight-label">Focus Area</div>
+            <div class="highlight-value">Cybersecurity & Ethical Hacking</div>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-icon">🐍</div>
+            <div class="highlight-label">Primary Language</div>
+            <div class="highlight-value">Python</div>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-icon">🎯</div>
+            <div class="highlight-label">Goal</div>
+            <div class="highlight-value">Security Researcher & Bug Bounty Hunter</div>
+          </div>
+        </div>
+        <a href="#contact" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Get In Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills">
+    <div class="section-header reveal">
+      <h2 class="section-title">Skills & Tools</h2>
+    </div>
+    <div class="skills-wrapper">
+      <div class="skills-groups">
+
+        <!-- Programming Languages -->
+        <div class="skill-group reveal">
+          <div class="skill-group-title"><i class="fas fa-code"></i> Programming Languages</div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-header"><span class="skill-name">🐍 Python</span><span class="skill-pct">88%</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="88%"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-header"><span class="skill-name">⚙️ C++</span><span class="skill-pct">75%</span></div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="75%"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-header"><span class="skill-name">🔷 C</span><span class="skill-pct">70%</span></div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="70%"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-header"><span class="skill-name">☕ Java</span><span class="skill-pct">65%</span></div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="65%"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Frameworks & Web -->
+        <div class="skill-group reveal">
+          <div class="skill-group-title"><i class="fas fa-globe"></i> Frameworks & Web</div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-header"><span class="skill-name">🌐 HTML</span><span class="skill-pct">85%</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="85%"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-header"><span class="skill-name">🎨 CSS</span><span class="skill-pct">78%</span></div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="78%"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-header"><span class="skill-name">💨 Tailwind CSS</span><span
+                class="skill-pct">72%</span></div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="72%"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cybersecurity Tools -->
+        <div class="skill-group reveal">
+          <div class="skill-group-title"><i class="fas fa-shield-alt"></i> Cybersecurity & Tools</div>
+          <div class="tools-grid">
+            <div class="tool-chip"><span class="chip-dot"></span>Kali Linux</div>
+            <div class="tool-chip"><span class="chip-dot"></span>Burp Suite</div>
+            <div class="tool-chip"><span class="chip-dot"></span>Wireshark</div>
+            <div class="tool-chip"><span class="chip-dot"></span>Splunk</div>
+            <div class="tool-chip"><span class="chip-dot"></span>VMware</div>
+            <div class="tool-chip"><span class="chip-dot"></span>MySQL</div>
+            <div class="tool-chip"><span class="chip-dot"></span>MongoDB</div>
+            <div class="tool-chip"><span class="chip-dot"></span>Git</div>
+            <div class="tool-chip"><span class="chip-dot"></span>GitHub</div>
+            <div class="tool-chip"><span class="chip-dot"></span>OSINT Tools</div>
+            <div class="tool-chip"><span class="chip-dot"></span>Ubuntu</div>
+            <div class="tool-chip"><span class="chip-dot"></span>VS Code</div>
+          </div>
+        </div>
+
+        <!-- Soft Skills -->
+        <div class="skill-group reveal">
+          <div class="skill-group-title"><i class="fas fa-brain"></i> Soft Skills</div>
+          <div class="tools-grid">
+            <div class="tool-chip" style="--accent-cyan:var(--accent-green);"><span class="chip-dot"
+                style="background:var(--accent-green)"></span>Problem Solving</div>
+            <div class="tool-chip" style="--accent-cyan:var(--accent-green);"><span class="chip-dot"
+                style="background:var(--accent-green)"></span>Teamwork</div>
+            <div class="tool-chip" style="--accent-cyan:var(--accent-green);"><span class="chip-dot"
+                style="background:var(--accent-green)"></span>Adaptability</div>
+            <div class="tool-chip" style="--accent-cyan:var(--accent-green);"><span class="chip-dot"
+                style="background:var(--accent-green)"></span>Project Management</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects">
+    <div class="section-header reveal">
+      <h2 class="section-title">Projects</h2>
+    </div>
+    <div class="projects-grid">
+
+      <!-- Project 1 -->
+      <div class="project-card reveal">
+        <div class="project-num">01</div>
+        <div class="project-icon">🕵️</div>
+        <h3 class="project-name">Admin Hunt</h3>
+        <div class="project-subtitle">Admin Panel Finder Tool · Aug 2025</div>
+        <p class="project-desc">
+          A powerful Python-based CLI reconnaissance tool designed to discover hidden admin and super-admin portals
+          using custom wordlists and OSINT-driven enumeration techniques.
+        </p>
+        <ul class="project-features">
+          <li>Custom wordlist-based admin panel enumeration</li>
+          <li>SSL verification bypass and custom browser headers</li>
+          <li>Intelligent request handling for higher accuracy</li>
+          <li>Google Dork generation for recon suggestions</li>
+          <li>OSINT-driven discovery pipeline</li>
+        </ul>
+        <div class="project-techs">
+          <span class="tech-badge">Python</span>
+          <span class="tech-badge">Requests</span>
+          <span class="tech-badge">BeautifulSoup</span>
+          <span class="tech-badge">CLI</span>
+          <span class="tech-badge">OSINT</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/pankajkumar2003/Admin-Hunt" target="_blank" rel="noopener" class="project-github-btn" aria-label="View Admin Hunt on GitHub">
+            <i class="fab fa-github"></i> View on GitHub
+          </a>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="project-card reveal">
+        <div class="project-num">02</div>
+        <div class="project-icon">🛡️</div>
+        <h3 class="project-name">Cyber Radar</h3>
+        <div class="project-subtitle">Real-Time Python Based Firewall · Jul 2025</div>
+        <p class="project-desc">
+          A Python-based real-time firewall system with a modern web interface, simulating enterprise-grade firewall
+          behavior with intrusion detection and centralized traffic management.
+        </p>
+        <ul class="project-features">
+          <li>Real-time network traffic monitoring & analysis</li>
+          <li>Rule-based IP filtering and port blocking</li>
+          <li>Intrusion detection simulation engine</li>
+          <li>Live log viewer with backend control panel</li>
+          <li>Web interface for centralized management</li>
+        </ul>
+        <div class="project-techs">
+          <span class="tech-badge">Python</span>
+          <span class="tech-badge">Flask</span>
+          <span class="tech-badge">HTML/CSS</span>
+          <span class="tech-badge">Socket</span>
+          <span class="tech-badge">Networking</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/pankajkumar2003/Cyber-Radar" target="_blank" rel="noopener" class="project-github-btn" aria-label="View Cyber Radar on GitHub">
+            <i class="fab fa-github"></i> View on GitHub
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ===== EXPERIENCE ===== -->
+  <section id="experience">
+    <div class="section-header reveal">
+      <h2 class="section-title">Training & Experience</h2>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item reveal">
+        <div class="timeline-dot">🎓</div>
+        <div class="timeline-body">
+          <div class="timeline-org">Lovely Professional University</div>
+          <div class="timeline-role">Summer Training — Data Structures & Algorithms in C++</div>
+          <div class="timeline-date">📅 March 2025 – April 2025</div>
+          <ul class="timeline-points">
+            <li>Implemented core data structures: Arrays, Linked Lists, Stacks, Queues, Trees, Heaps, and Graphs in C++
+            </li>
+            <li>Solved 100+ algorithmic problems focusing on time and space optimization, improving problem-solving
+              efficiency by 30%</li>
+            <li>Applied advanced concepts: Dynamic Programming, Backtracking, and Greedy Algorithms for real-world
+              coding challenges</li>
+            <li>Practiced competitive programming patterns and optimized complex solutions for production-level
+              performance</li>
+          </ul>
+          <div class="timeline-tech">
+            <span>C++</span>
+            <span>VS Code</span>
+            <span>DSA</span>
+            <span>Competitive Programming</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot">🎓</div>
+        <div class="timeline-body">
+          <div class="timeline-org">Lovely Professional University</div>
+          <div class="timeline-role">B.Tech — Computer Science & Engineering; CGPA: 6.0</div>
+          <div class="timeline-date">📅 August 2023 – Present &nbsp;·&nbsp; Punjab, India</div>
+          <ul class="timeline-points">
+            <li>Currently pursuing Bachelor of Technology in Computer Science and Engineering</li>
+            <li>Focus areas: Cybersecurity, Python Development, Data Structures & Algorithms</li>
+            <li>Active participation in hackathons, community development projects, and technical events</li>
+          </ul>
+          <div class="timeline-tech">
+            <span>Computer Science</span>
+            <span>Engineering</span>
+            <span>CGPA: 6.0</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot">🏫</div>
+        <div class="timeline-body">
+          <div class="timeline-org">MLDPK Inter Yadav College</div>
+          <div class="timeline-role">Intermediate (12th); Percentage: 62%</div>
+          <div class="timeline-date">📅 April 2020 – March 2022 &nbsp;·&nbsp; Araria, Bihar</div>
+          <ul class="timeline-points">
+            <li>Completed Intermediate education with focus on Science stream</li>
+            <li>Built foundational knowledge in Mathematics and Computer Science</li>
+          </ul>
+          <div class="timeline-tech">
+            <span>Intermediate</span>
+            <span>Science</span>
+            <span>62%</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot">📚</div>
+        <div class="timeline-body">
+          <div class="timeline-org">Bright Career School</div>
+          <div class="timeline-role">Matriculation (10th); Percentage: 61%</div>
+          <div class="timeline-date">📅 April 2018 – March 2019 &nbsp;·&nbsp; Purnia, Bihar</div>
+          <ul class="timeline-points">
+            <li>Completed Matriculation with solid academic foundation</li>
+            <li>Developed early interest in technology and problem-solving</li>
+          </ul>
+          <div class="timeline-tech">
+            <span>Matriculation</span>
+            <span>10th</span>
+            <span>61%</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ===== CERTIFICATES ===== -->
+  <section id="certificates">
+    <div class="section-header reveal">
+      <h2 class="section-title">Certifications</h2>
+    </div>
+    <p class="certs-hint reveal">🖱️ Hover to preview · Click to view full certificate</p>
+    <div class="certs-grid">
+
+      <!-- CCEP -->
+      <div class="cert-flip-wrapper reveal">
+        <a class="cert-flip-card" href="assets/ccep.png" target="_blank" rel="noopener">
+          <div class="cert-flip-front">
+            <div class="cert-icon">🔐</div>
+            <div>
+              <div class="cert-name">Certified Cybersecurity Educator Professional (CCEP)</div>
+              <div class="cert-issuer">Red Team Leaders</div>
+              <div class="cert-date">📅 November 2025</div>
+            </div>
+          </div>
+          <div class="cert-flip-back">
+            <img src="assets/ccep.png" alt="CCEP Certificate" />
+            <div class="cert-back-overlay">
+              <i class="fas fa-search-plus"></i>
+              <span>Click to view full certificate</span>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <!-- Java -->
+      <div class="cert-flip-wrapper reveal">
+        <a class="cert-flip-card" href="assets/CERTIFICATE JAVA.pdf" target="_blank" rel="noopener">
+          <div class="cert-flip-front">
+            <div class="cert-icon">☕</div>
+            <div>
+              <div class="cert-name">Programming in Java</div>
+              <div class="cert-issuer">NeoColab</div>
+              <div class="cert-date">📅 May 2025</div>
+            </div>
+          </div>
+          <div class="cert-flip-back">
+            <img src="assets/java_cert.png" alt="Java Certificate" />
+            <div class="cert-back-overlay">
+              <i class="fas fa-search-plus"></i>
+              <span>Click to view full certificate</span>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <!-- Summer Training -->
+      <div class="cert-flip-wrapper reveal">
+        <a class="cert-flip-card" href="assets/Summer Training.pdf" target="_blank" rel="noopener">
+          <div class="cert-flip-front">
+            <div class="cert-icon">🎓</div>
+            <div>
+              <div class="cert-name">Summer Training — Data Structures &amp; Algorithms in C++</div>
+              <div class="cert-issuer">Lovely Professional University</div>
+              <div class="cert-date">📅 April 2025</div>
+            </div>
+          </div>
+          <div class="cert-flip-back">
+            <img src="assets/summer_training_cert.png" alt="Summer Training Certificate" />
+            <div class="cert-back-overlay">
+              <i class="fas fa-search-plus"></i>
+              <span>Click to view full certificate</span>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <!-- Hardware & OS -->
+      <div class="cert-flip-wrapper reveal">
+        <a class="cert-flip-card" href="assets/hardware.pdf" target="_blank" rel="noopener">
+          <div class="cert-flip-front">
+            <div class="cert-icon">💻</div>
+            <div>
+              <div class="cert-name">Introduction to Hardware and Operating System</div>
+              <div class="cert-issuer">Coursera</div>
+              <div class="cert-date">📅 November 2024</div>
+            </div>
+          </div>
+          <div class="cert-flip-back">
+            <img src="assets/hardware_cert.png" alt="Hardware & OS Certificate" />
+            <div class="cert-back-overlay">
+              <i class="fas fa-search-plus"></i>
+              <span>Click to view full certificate</span>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <!-- Bits & Bytes -->
+      <div class="cert-flip-wrapper reveal">
+        <a class="cert-flip-card" href="assets/bits and bytes.pdf" target="_blank" rel="noopener">
+          <div class="cert-flip-front">
+            <div class="cert-icon">🌐</div>
+            <div>
+              <div class="cert-name">The Bits and Bytes of Computer Networks</div>
+              <div class="cert-issuer">Google · Coursera</div>
+              <div class="cert-date">📅 September 2024</div>
+            </div>
+          </div>
+          <div class="cert-flip-back">
+            <img src="assets/bits_bytes_cert.png" alt="Bits & Bytes Certificate" />
+            <div class="cert-back-overlay">
+              <i class="fas fa-search-plus"></i>
+              <span>Click to view full certificate</span>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <!-- Fundamentals -->
+      <div class="cert-flip-wrapper reveal">
+        <a class="cert-flip-card" href="assets/fundamental .pdf" target="_blank" rel="noopener">
+          <div class="cert-flip-front">
+            <div class="cert-icon">📡</div>
+            <div>
+              <div class="cert-name">Fundamentals of Network Communication</div>
+              <div class="cert-issuer">Coursera</div>
+              <div class="cert-date">📅 August 2024</div>
+            </div>
+          </div>
+          <div class="cert-flip-back">
+            <img src="assets/fundamental_cert.png" alt="Network Communication Certificate" />
+            <div class="cert-back-overlay">
+              <i class="fas fa-search-plus"></i>
+              <span>Click to view full certificate</span>
+            </div>
+          </div>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ===== ACHIEVEMENTS ===== -->
+  <section id="achievements">
+    <div class="section-header reveal">
+      <h2 class="section-title">Achievements</h2>
+    </div>
+    <p class="certs-hint reveal">🖱️ Hover to preview · Click to view full certificate</p>
+    <div class="achievements-grid">
+
+      <!-- Community Development -->
+      <div class="ach-flip-wrapper reveal">
+        <a class="ach-flip-card" href="assets/NGO1.jpeg" target="_blank" rel="noopener">
+          <div class="ach-flip-front">
+            <div class="ach-icon">🌍</div>
+            <div>
+              <div class="ach-title">Community Development Project</div>
+              <div class="ach-date">📅 June 2024</div>
+              <div class="ach-desc">
+                Identified rural literacy challenges in collaboration with NGME&WT and contributed to raising educational
+                awareness and supporting community-based learning initiatives.
+              </div>
+            </div>
+          </div>
+          <div class="ach-flip-back">
+            <img src="assets/NGO1.jpeg" alt="Community Development Certificate" />
+            <div class="cert-back-overlay">
+              <i class="fas fa-search-plus"></i>
+              <span>Click to view full certificate</span>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <!-- Binary Blitz Hackathon -->
+      <div class="ach-flip-wrapper reveal">
+        <a class="ach-flip-card" href="assets/hackathon.jpg" target="_blank" rel="noopener">
+          <div class="ach-flip-front">
+            <div class="ach-icon">⚡</div>
+            <div>
+              <div class="ach-title">24-Hour Hackathon — Binary Blitz</div>
+              <div class="ach-date">📅 March 2024</div>
+              <div class="ach-desc">
+                Qualified for Round 2 of an intense 24-hour hackathon organized by Binary Blitz, demonstrating exceptional
+                problem-solving abilities and rapid prototyping skills under pressure.
+              </div>
+            </div>
+          </div>
+          <div class="ach-flip-back">
+            <img src="assets/hackathon.jpg" alt="Binary Blitz Hackathon Certificate" />
+            <div class="cert-back-overlay">
+              <i class="fas fa-search-plus"></i>
+              <span>Click to view full certificate</span>
+            </div>
+          </div>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact">
+    <div class="section-header reveal">
+      <h2 class="section-title">Contact Me</h2>
+    </div>
+    <div class="contact-wrapper">
+
+      <div class="contact-info reveal-left">
+        <h3>Let's <span style="color:var(--accent-cyan)">Connect</span></h3>
+        <p>I'm always open to discussing cybersecurity, new projects, collaboration opportunities, or just a good
+          conversation about tech. Feel free to reach out!</p>
+        <div class="contact-items">
+
+          <div class="contact-item">
+            <div class="contact-item-icon">📧</div>
+            <div>
+              <div class="contact-item-label">Email</div>
+              <div class="contact-item-value"><a
+                  href="mailto:pankajkumar8048664@gmail.com">pankajkumar8048664@gmail.com</a></div>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item-icon">📱</div>
+            <div>
+              <div class="contact-item-label">Mobile</div>
+              <div class="contact-item-value"><a href="tel:+919771489516">+91-9771489516</a></div>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fab fa-linkedin" style="color:var(--accent-cyan)"></i></div>
+            <div>
+              <div class="contact-item-label">LinkedIn</div>
+              <div class="contact-item-value"><a href="https://linkedin.com/in/pankajkumar77" target="_blank"
+                  rel="noopener">linkedin.com/in/pankajkumar77</a></div>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fab fa-github" style="color:var(--accent-cyan)"></i></div>
+            <div>
+              <div class="contact-item-label">GitHub</div>
+              <div class="contact-item-value"><a href="https://github.com/pankajkumar2003" target="_blank"
+                  rel="noopener">github.com/pankajkumar2003</a></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="contact-form reveal-right">
+        <form id="contactForm" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="contact" />
+          <p class="hidden-field" style="display:none;"><input name="bot-field" /></p>
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Write your message here..." required></textarea>
+          </div>
+          <button type="submit" class="btn-submit" id="submitBtn"><i class="fas fa-paper-plane"></i>&nbsp; Send Message</button>
+        </form>
+        <div class="form-success" id="formSuccess">
+          <i class="fas fa-check-circle" style="font-size:2rem;margin-bottom:10px;display:block;"></i>
+          Message sent! I'll get back to you soon. 🚀
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">&lt;<span>PKY</span>/&gt;</div>
+      <div class="footer-text">
+        Crafted with <span>❤️</span> by <span>Pankaj Kumar Yadav</span> &copy; 2025<br />
+        Cybersecurity Enthusiast · Python Developer · Bug Bounty Learner
+      </div>
+      <div class="footer-socials">
+        <a href="https://github.com/pankajkumar2003" target="_blank" rel="noopener" class="footer-social"
+          aria-label="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://linkedin.com/in/pankajkumar77" target="_blank" rel="noopener" class="footer-social"
+          aria-label="LinkedIn">
+          <i class="fab fa-linkedin"></i>
+        </a>
+        <a href="mailto:pankajkumar8048664@gmail.com" class="footer-social" aria-label="Email">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
